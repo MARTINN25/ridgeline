@@ -1,3 +1,4 @@
+
 # Ridgeline Coffee
 
 A demo coffee shop where you pick a taste first and the coffee second. Built as a portfolio piece: nothing is charged and nothing ships.
@@ -20,7 +21,7 @@ Next.js 15 (App Router, static export), React 19, TypeScript, Tailwind CSS v4, M
 
 ## Run it
 
-```
+```bash
 npm install
 npm run dev
 ```
@@ -29,7 +30,7 @@ Open http://localhost:3000/ridgeline/
 
 ## Build
 
-```
+```bash
 npx next build
 ```
 
