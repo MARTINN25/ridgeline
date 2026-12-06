@@ -42,4 +42,4 @@ The static site lands in `out/`. It is set up for GitHub Pages under the `/ridge
 - `components/home/`: home page sections.
 - `components/quiz.tsx`, `components/guide.tsx`, `components/cart.tsx`, `components/store.tsx`: quiz, guide timer, cart parts, state.
 - `components/poster.tsx`: the coloured header used on inner pages.
-- `public/img/`: bag, ingredient, tool and quiz photos (generated for this project).
+- `public/img/`: bag, ingredient, tool and quiz photos (made for this project).
